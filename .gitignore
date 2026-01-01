@@ -1,0 +1,9 @@
+/docs/
+/lib/
+/bin/
+/.shards/
+*.dwarf
+
+/crystal/lib
+/crystal/bin
+/go/benchmark_pg
